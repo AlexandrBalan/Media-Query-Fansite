@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/*header nav*/
+header {
+    background-color: #111;
+    color: #fff;
+    padding: 0.75rem 1rem;
+}
+
+header h1 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.5rem;
+}
+
+.main-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-nav li {
+    display: inline-block;
+    margin-right: 0.75rem;
+}
+
+.main-nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.2rem 0.4rem;
+    border-radius: 3px;
+    font-size: 0.95rem;
+}
+
+.main-nav a[aria-current="page"] {
+    background-color: #e63946;
+}
+
+/*main and footer*/
+main {
+    padding: 1rem;
+}
+
+footer {
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 0.75rem;
+    font-size: 0.85rem;
+}
+
+/*box style*/
+.box {
+    background-color: #ffffff;
+    padding: 0.75rem;
+    border-radius: 4px;
+}
+
+/*table, forms and the buttons*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 0.5rem;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 0.4rem;
+    text-align: left;
+}
+
+form input, form select, form textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 0.35rem;
+    margin: 0.2rem 0 0.4rem;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+}
+
+button {
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 3px;
+    background-color: #e63946;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+/* grid*/
+.grid-home, .grid-characters, .grid-cars {
+    display: grid;
+    gap: 0.75rem;
+}
+
+/*character spacing*/
+.char-card img {
+    margin-bottom: 0.4rem;
+}
+
+/*media queries*/
+@media (min-width: 700px) {
+
+    /* home grid tablet */
+    .home-page .grid-home {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    /* characters grid tablet */
+    .characters-page .grid-characters {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* cars grid tablet */
+    .cars-page .grid-cars {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* desktop layout */
+@media (min-width: 1000px) {
+
+    /* home grid desktop*/
+    .home-page .grid-home {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    /* characters grid desktop*/
+    .characters-page .grid-characters {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    /* cars grid desktop*/
+    .cars-page .grid-cars {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
